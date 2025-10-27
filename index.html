@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nasir's ENGLISH & ICT</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>📢 New Batch Starting October 15, 2025 - Enroll Now!</p>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Nasir's ENGLISH & ICT</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#teachers">Teachers</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#admission">Admission</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="theme-toggle" id="theme-toggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Nasir's ENGLISH & ICT</h1>
+            <p>Learn English & Coding Skills for Your Future</p>
+            <a href="#admission" class="btn">Get Admission</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="container">
+        <div class="section-title">
+            <h2>About Us</h2>
+        </div>
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Our Story</h3>
+                <p>Founded in 2010, Nasir's ENGLISH & ICT has been empowering students with essential language and technology skills for over a decade. We started with a small classroom and a big vision to make quality education accessible to everyone.</p>
+                <p>Today, we're proud to have trained over 5,000 students who are now successful professionals in various industries.</p>
+                
+                <div class="features">
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Practical Learning</h4>
+                            <p>Hands-on projects and real-world applications</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Experienced Mentors</h4>
+                            <p>Industry professionals with 10+ years experience</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Flexible Schedule</h4>
+                            <p>Weekday and weekend batches available</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Classroom" style="width: 100%; border-radius: 10px;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="container">
+        <div class="section-title">
+            <h2>Our Courses</h2>
+        </div>
+        <div class="courses">
+            <div class="course-category">
+                <button class="category-btn active" data-category="all">All Courses</button>
+                <button class="category-btn" data-category="english">English</button>
+                <button class="category-btn" data-category="ict">ICT</button>
+            </div>
+            <div class="course-grid">
+                <div class="course-card" data-category="english">
+                    <div class="course-img">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>Spoken English</h3>
+                        <p>Improve your speaking skills with our interactive conversation classes.</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 3 Months</span>
+                            <span><i class="fas fa-tag"></i> $150</span>
+                        </div>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+                <div class="course-card" data-category="english">
+                    <div class="course-img">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>English Grammar</h3>
+                        <p>Master the rules of English grammar with comprehensive lessons.</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 2 Months</span>
+                            <span><i class="fas fa-tag"></i> $120</span>
+                        </div>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+                <div class="course-card" data-category="english">
+                    <div class="course-img">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>IELTS Preparation</h3>
+                        <p>Get ready for the IELTS exam with our specialized training.</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 4 Months</span>
+                            <span><i class="fas fa-tag"></i> $200</span>
+                        </div>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+                <div class="course-card" data-category="ict">
+                    <div class="course-img">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>Web Development</h3>
+                        <p>Learn to build modern websites with HTML, CSS, and JavaScript.</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 6 Months</span>
+                            <span><i class="fas fa-tag"></i> $300</span>
+                        </div>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+                <div class="course-card" data-category="ict">
+                    <div class="course-img">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>Python Programming</h3>
+                        <p>Master Python programming from basics to advanced concepts.</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 5 Months</span>
+                            <span><i class="fas fa-tag"></i> $250</span>
+                        </div>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+                <div class="course-card" data-category="ict">
+                    <div class="course-img">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>MS Office Suite</h3>
+                        <p>Become proficient in Word, Excel, PowerPoint, and more.</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 2 Months</span>
+                            <span><i class="fas fa-tag"></i> $100</span>
+                        </div>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+                <div class="course-card" data-category="ict">
+                    <div class="course-img">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <div class="course-content">
+                        <h3>Graphic Design</h3>
+                        <p>Create stunning visuals with Adobe Photoshop and Illustrator.</p>
+                        <div class="course-meta">
+                            <span><i class="far fa-clock"></i> 4 Months</span>
+                            <span><i class="fas fa-tag"></i> $220</span>
+                        </div>
+                        <a href="#" class="btn">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teachers Section -->
+    <section id="teachers" class="container">
+        <div class="section-title">
+            <h2>Our Teachers</h2>
+        </div>
+        <div class="teachers-grid">
+            <div class="teacher-card">
+                <div class="teacher-img">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+                <div class="teacher-content">
+                    <h3>Nasir Ahmed</h3>
+                    <p>Founder & Lead Instructor</p>
+                    <p class="teacher-bio">M.A. in English Literature, 15+ years teaching experience. Specializes in Spoken English and IELTS preparation.</p>
+                </div>
+            </div>
+            <div class="teacher-card">
+                <div class="teacher-img">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="teacher-content">
+                    <h3>Sarah Johnson</h3>
+                    <p>English Language Expert</p>
+                    <p class="teacher-bio">CELTA certified, 10+ years experience. Expert in grammar and business communication.</p>
+                </div>
+            </div>
+            <div class="teacher-card">
+                <div class="teacher-img">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <div class="teacher-content">
+                    <h3>Michael Chen</h3>
+                    <p>Web Development Instructor</p>
+                    <p class="teacher-bio">Full-stack developer, 8+ years industry experience. Specializes in JavaScript frameworks.</p>
+                </div>
+            </div>
+            <div class="teacher-card">
+                <div class="teacher-img">
+                    <i class="fas fa-user-cog"></i>
+                </div>
+                <div class="teacher-content">
+                    <h3>Emily Rodriguez</h3>
+                    <p>Python & Data Science</p>
+                    <p class="teacher-bio">M.S. in Computer Science, 7+ years teaching. Expert in Python and machine learning.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="container">
+        <div class="section-title">
+            <h2>Gallery & Activities</h2>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Classroom">
+                <div class="gallery-overlay">
+                    <h3>English Class</h3>
+                    <p>Interactive learning environment</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Coding Workshop">
+                <div class="gallery-overlay">
+                    <h3>Coding Workshop</h3>
+                    <p>Hands-on programming session</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Student Project">
+                <div class="gallery-overlay">
+                    <h3>Student Projects</h3>
+                    <p>Showcasing student work</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Certificate">
+                <div class="gallery-overlay">
+                    <h3>Achievements</h3>
+                    <p>Certificate distribution ceremony</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Group Study">
+                <div class="gallery-overlay">
+                    <h3>Group Study</h3>
+                    <p>Collaborative learning sessions</p>
+                </div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Presentation">
+                <div class="gallery-overlay">
+                    <h3>Student Presentations</h3>
+                    <p>Building confidence through public speaking</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission Section -->
+    <section id="admission" class="container">
+        <div class="section-title">
+            <h2>Admission Form</h2>
+        </div>
+        <form class="admission-form" id="admission-form">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label for="course">Select Course</label>
+                <select id="course" class="form-control" required>
+                    <option value="">-- Select a Course --</option>
+                    <option value="spoken-english">Spoken English</option>
+                    <option value="english-grammar">English Grammar</option>
+                    <option value="ielts">IELTS Preparation</option>
+                    <option value="web-dev">Web Development</option>
+                    <option value="python">Python Programming</option>
+                    <option value="ms-office">MS Office Suite</option>
+                    <option value="graphic-design">Graphic Design</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="message">Additional Information (Optional)</label>
+                <textarea id="message" class="form-control" rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn">Submit Application</button>
+        </form>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="container">
+        <div class="section-title">
+            <h2>Student Testimonials</h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <p>The teachers at Nasir's ENGLISH & ICT are incredibly supportive. I improved my English speaking skills significantly in just 3 months!</p>
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-img">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="author-info">
+                        <h4>Fatima Rahman</h4>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <p>The Web Development course gave me the skills I needed to start my career as a developer. The hands-on projects were invaluable.</p>
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-img">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="author-info">
+                        <h4>Ahmed Hassan</h4>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-content">
+                    <p>I scored 7.5 in IELTS after taking the preparation course here. The mock tests and personalized feedback made all the difference.</p>
+                </div>
+                <div class="testimonial-author">
+                    <div class="author-img">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="author-info">
+                        <h4>Samina Akhtar</h4>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="container">
+        <div class="section-title">
+            <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>What are the class timings?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>We offer flexible timings including morning, afternoon, and evening batches. Weekend classes are also available on Saturdays and Sundays.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Do you provide certificates after course completion?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes, we provide certificates of completion for all our courses. These certificates are recognized by many employers and educational institutions.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Are there any prerequisites for the courses?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Most of our beginner courses have no prerequisites. For advanced courses, we recommend having basic knowledge of the subject. You can contact us for specific course requirements.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>Do you offer installment payment options?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Yes, we offer flexible payment plans including installment options for most of our courses. Please contact our admin office for more details.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>How do I register for a course?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>You can register by filling out the admission form on our website, or by visiting our center in person. Our staff will guide you through the registration process.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="container">
+        <div class="section-title">
+            <h2>Contact Us</h2>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Get in Touch</h3>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Address</h4>
+                        <p>123 Education Street, Knowledge City, KC 12345</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+1 (123) 456-7890</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>info@nasirsenglishict.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-clock"></i>
+                    <div>
+                        <h4>Working Hours</h4>
+                        <p>Monday - Friday: 9:00 AM - 8:00 PM</p>
+                        <p>Saturday - Sunday: 10:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="contact-name">Your Name</label>
+                        <input type="text" id="contact-name" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-email">Your Email</label>
+                        <input type="email" id="contact-email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-subject">Subject</label>
+                        <input type="text" id="contact-subject" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-message">Message</label>
+                        <textarea id="contact-message" class="form-control" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Nasir's ENGLISH & ICT</h3>
+                    <p>Empowering students with essential language and technology skills since 2010.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#courses">Courses</a></li>
+                        <li><a href="#teachers">Teachers</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Popular Courses</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Spoken English</a></li>
+                        <li><a href="#">IELTS Preparation</a></li>
+                        <li><a href="#">Web Development</a></li>
+                        <li><a href="#">Python Programming</a></li>
+                        <li><a href="#">Graphic Design</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Education Street, Knowledge City</li>
+                        <li><i class="fas fa-phone-alt"></i> +1 (123) 456-7890</li>
+                        <li><i class="fas fa-envelope"></i> info@nasirsenglishict.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Nasir's ENGLISH & ICT. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
